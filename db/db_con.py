@@ -2,7 +2,7 @@ import sqlite3
 
 def get_connection():
     try:
-        con = sqlite3.connect("db/muzaleva.db")
+        con = sqlite3.connect("db/kuprikova_korneeva.db")
         con.row_factory = sqlite3.Row
         con.execute("PRAGMA foreign_keys = ON")
         print("Успешное подключение!")
